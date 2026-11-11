@@ -1,0 +1,8 @@
+print("================ Bienvenidos a mi calculador =================")
+a = input("Ingresa el primer númer: ")
+b = input("Ingresa el segundo número: ")
+a = int(a)
+b = int(b)
+print("La multiplicacion es: ",a*b)
+print("La divicion es: ",a/b)
+print("=========================Gracias===========================")
